@@ -13,17 +13,17 @@ De resultaten zijn relevant voor de zoekterm en de woorden in de WordCloud geven
 Door gebruik te maken van de "uncommonly common" woorden, is de relevantie van de woorden een pluspunt.
 Dit houdt namelijk in dat de woorden in de WordCloud een hoge term frequency en een lage document frequency hebben.  
 
-**Code** 
-`  
-def gen_tags(words): # words is a dict with string:integer pairs
-    return ' '.join([('<font size="%d">%s</font>'%(min(1+p*14/max(words.values()), 5), x)) for (x, p) in words.items()])
+**Code**  
 
-def make_cloud(woorden):
-    woorden = { k:woorden[k] for k in woorden if k not in search_query }
-    cloud='<center>'+gen_tags(woorden)+'</center>'
-    return cloud
+`def gen_tags(words): # words is a dict with string:integer pairs
+        return ' '.join([('<font size="%d">%s</font>'%(min(1+p*14/max(words.values()), 5), x)) for (x, p) in words.items()])
 
-search_query = request.POST['wordcloud_search_box']
+    def make_cloud(woorden):
+        woorden = { k:woorden[k] for k in woorden if k not in search_query }
+        cloud='<center>'+gen_tags(woorden)+'</center>'
+        return cloud
+
+    search_query = request.POST['wordcloud_search_box']
     # Do whatever you need with the word the user looked for
     q = {
             "query": {
