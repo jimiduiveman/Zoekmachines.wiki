@@ -11,4 +11,31 @@ Plus en min punten?
 
 Door gebruik te maken van een verticale tijdlijn kan er overzichtelijk door de tijd heen gescrolld worden.
 Echter kan men dan wel opmerken dat bepaalde jaartallen ontbreken in de dataset.
-Daarnaast worden partijen als "Fractie Wilders" weergegeven als twee partijen, namelijk "Fractie" en "Wilders".
+Daarnaast worden partijen als "Fractie Wilders" weergegeven als twee partijen, namelijk "Fractie" en "Wilders".  
+
+**Code**  
+
+`q = {
+
+            "query": {
+                "match": {
+                    "vraag": search_query
+                        }
+                    },
+
+      "size": 0,
+      "aggs": {
+        "prod_agg": {
+          "terms": {
+            "field": "jaar"
+          },
+          "aggs": {
+            "brand_agg": {
+              "terms": {
+                "field": "partij"
+              }
+            }
+          }
+        }
+      }
+    }`
