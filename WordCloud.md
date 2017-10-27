@@ -17,7 +17,7 @@ Dit houdt namelijk in dat de woorden in de WordCloud een hoge term frequency en 
   
    def gen_tags(words): # words is a dict with string:integer pairs
         return ' '.join([('<font size="%d">%s</font>'%(min(1+p*14/max(words.values()), 5), x)) for (x, p) in words.items()])
-
+``
     def make_cloud(woorden):
         woorden = { k:woorden[k] for k in woorden if k not in search_query }
         cloud='<center>'+gen_tags(woorden)+'</center>'
