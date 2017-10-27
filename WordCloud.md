@@ -14,7 +14,8 @@ Door gebruik te maken van de "uncommonly common" woorden, is de relevantie van d
 Dit houdt namelijk in dat de woorden in de WordCloud een hoge term frequency en een lage document frequency hebben.  
 
 **Code**  
-`   def gen_tags(words): # words is a dict with string:integer pairs
+`   
+    def gen_tags(words): # words is a dict with string:integer pairs
         return ' '.join([('<font size="%d">%s</font>'%(min(1+p*14/max(words.values()), 5), x)) for (x, p) in words.items()])
 
     def make_cloud(woorden):
