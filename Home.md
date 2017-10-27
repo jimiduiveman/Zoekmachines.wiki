@@ -1,5 +1,5 @@
 # Welcome to the Zoekmachines wiki!
-In deze map bevindt zich ook een READ ME file met een paar stappen, wanneer deze doorlopen wordt kunnen alle onderdelen van de opdracht overzichtelijk gevonden worden.
+In deze map bevindt zich ook een READ ME file met een paar stappen, wanneer deze doorlopen wordt kunnen alle onderdelen van de opdracht overzichtelijk gevonden worden op onze eigen website (ipv deze kale wiki).
 ## Info  
 
 **Groepsnaam:** 
