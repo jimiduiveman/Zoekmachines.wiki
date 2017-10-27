@@ -15,7 +15,7 @@ Daarnaast worden partijen als "Fractie Wilders" weergegeven als twee partijen, n
 
 **Code**  
 
-`q = {
+`          q = {
 
             "query": {
                 "match": {
