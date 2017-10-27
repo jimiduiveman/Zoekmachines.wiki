@@ -12,4 +12,22 @@ Plus en min punten?
 De resultaten zijn relevant voor de zoekterm en de titel weergeeft de inhoud van de motie correct.
 Hierbij wordt bovendien goed rekening gehouden met het voorkomen van de gegeven zoektermen.
 Bijvoorbeeld wanneer er maar twee termen gematcht worden scoort dit document beduidend lager dan bij drie gematchte termen.
-Een enkel minpunt is dat wanneer er maar een van de drie gegeven termen matcht, de resultaten minder relevant zijn voor de query.
+Een enkel minpunt is dat wanneer er maar een van de drie gegeven termen matcht, de resultaten minder relevant zijn voor de query.  
+
+**Code**  
+`q = {
+      "query": {
+        "bool": {
+          "should": [
+            { "match": { "vraag":  adv_search_query }},
+            { "match": { "jaar": jaar_search_query   }},
+            { "match": { "partij": partij_search_query   }}
+          ]
+        }
+      },
+      "highlight": {
+          "fields" : {
+              "titel" : {}
+          }
+      }
+    }`
