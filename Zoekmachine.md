@@ -12,7 +12,8 @@ De resultaten zijn relevant voor de zoekterm en de titel weergeeft de inhoud van
 Echter wanneer er gezocht wordt op de Nederlandse term "file", worden moties met het Engelse "file" ook weergeven.  
 
 **Code**  
-`q = {
+
+      q = {
         "query" : {
             "match" : {
                 "vraag" : search_query
@@ -23,4 +24,4 @@ Echter wanneer er gezocht wordt op de Nederlandse term "file", worden moties met
                 "titel" : {}
             }
         }
-    }`
+    }
