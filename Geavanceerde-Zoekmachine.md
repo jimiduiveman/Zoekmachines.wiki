@@ -15,7 +15,7 @@ Bijvoorbeeld wanneer er maar twee termen gematcht worden scoort dit document bed
 Een enkel minpunt is dat wanneer er maar een van de drie gegeven termen matcht, de resultaten minder relevant zijn voor de query.  
 
 **Code**  
-`q = {
+    q = {
       "query": {
         "bool": {
           "should": [
@@ -30,4 +30,4 @@ Een enkel minpunt is dat wanneer er maar een van de drie gegeven termen matcht, 
               "titel" : {}
           }
       }
-    }`
+    }
